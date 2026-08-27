@@ -1,0 +1,11 @@
+pandas>=2.0.0
+numpy>=1.24.0
+torch>=2.0.0
+transformers>=4.30.0
+
+# Offline fallback only (used automatically if huggingface.co can't be
+# reached, e.g. a locked-down sandbox/CI environment). Not needed on a
+# normal machine with internet access.
+spacy>=3.7.0
+# after installing spacy, get the fallback model with:
+#   python -m spacy download en_core_web_md
